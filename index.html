@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Fundamentals Showcase</title>
+
+  <!-- External CSS File -->
+  <link rel="stylesheet" href="./syle.css" />
+</head>
+<body>
+
+  <header style="text-align:left; padding:20px;">
+    <h1>CSS Fundamentals Showcase</h1>
+    <p>Demonstrating the folloliwing CSS attributes: <ul>
+                                                          <li>colors</li> 
+                                                          <li>fonts</li>
+                                                          <li>box model</li>
+                                                          <li>selectors</li>
+                                                          <li>positioning</li>
+                                                          <li>display</li>
+                                                          <li>float</li>
+                                                          <li>Responsive design </li>
+    </p> 
+  </header>
+
+  <section class="container">
+
+    <div class="card">
+      <h2>Colors & Fonts</h2>
+      <p class="font-demo">Styled text with font properties.</p>
+    </div>
+
+    <div class="card">
+      <h2>Box Model</h2>
+      <p>Padding, margin, and border are visible here.</p>
+    </div>
+
+    <div class="card relative-box">
+      <span class="badge">NEW</span>
+      <h2>Positioning</h2>
+      <p>Badge is absolutely positioned.</p>
+    </div>
+
+    <div class="card clearfix">
+      <h2>Float</h2>
+      <div class="float-box"></div>
+      <p>Text wraps around floated box.</p>
+    </div>
+
+    <div class="card">
+      <h2>Display Types</h2>
+      <span class="inline">Inline</span>
+      <div class="block">Block</div>
+      <div class="inline-block">Inline-block</div>
+    </div>
+
+    <div class="card">
+      <h2>Specificity</h2>
+      <p>This text is gray.</p>
+      <p id="special">This text is white due to higher specificity.</p>
+    </div>
+
+  </section>
+
+</body>
+</html>
